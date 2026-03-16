@@ -1,0 +1,1 @@
+# totp-impl-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 totp_impl.py\n```\n
